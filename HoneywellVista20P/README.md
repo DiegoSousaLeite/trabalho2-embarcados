@@ -7,7 +7,7 @@
 | Diego Sousa Leite                      | 221007994    |
 | Danilo Carvalho Antunes                | 211039312    |
 | Pedro Henrique Fernandino da Silva     | 221031354    |
-| [Nome do Integrante 4]                 | [Matrícula]  |
+| Valderson Pontes da Silva Junior       | 190020521    |
 
 ---
 
