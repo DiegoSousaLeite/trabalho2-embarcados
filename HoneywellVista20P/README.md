@@ -219,23 +219,23 @@ flowchart TD
 
 ## 5. Produtos Relacionados
 
-* ### [DSC PowerSeries PC1616](https://www.dsc.com/)
+* ### [DSC PowerSeries PC1616](https://www.dsc.com/alarm-security-products/PC1616%20-%20PowerSeries%20Control%20Panel%20PC1616/1)
 
 
 Sistema híbrido de arquitetura comparável à Honeywell, focado no mercado global de centrais microcontroladas *offline*, com topologia direta analógica e barramento proprietário de 4 fios.
-* ### [Paradox Magellan MG5050](https://www.paradox.com/)
+* ### [Paradox Magellan MG5050](https://www.paradox.com/Downloader/?ID=8706)
 
 
 Central inovou o mercado pela integração de rádio frequência (RF) nativa on-board e sub-rotinas constantes de segurança de perímetro armado contínuo (algoritmo *StayD*).
-* ### [Texecom Premier Elite 48](https://www.texe.com/)
+* ### [Texecom Premier Elite 48](https://www.texe.com/products/premier-elite-48/)
 
 
 Um robusto hub de arquitetura assíncrona, reconhecido por associar portas de processamento analógico com a tecnologia multiponto dinâmica de malha tolerante a ruído (*Ricochet Mesh*).
-* ### [Bosch Solution 3000](https://www.boschsecurity.com/)
+* ### [Bosch Solution 3000](https://media.boschsecurity.com/fs/media/pb/images/products/intrusion_alarm/solution_2000___3000/Solution-2000-3000-Brochure-2021.pdf)
 
 
 Painel de segurança altamente protegido eletricamente. Possui arquitetura linear limitativa focada na rejeição de interrupções de falsos positivos através de severa retificação térmica em seus ADCs.
-* ### [Amazon Ring Alarm](https://ring.com/)
+* ### [Amazon Ring Alarm](https://ring.com/us/en/support/articles/n67c7/Ring-Alarm-Gen-2-Setup-Instructions-and-Installation-Guide)
 
 
 Inversão do paradigma original: este produto abandona conexões físicas de EOLR e processamento analógico denso na borda em prol de *gateways* virtuais e conectividade dependente da nuvem.
@@ -288,13 +288,13 @@ Inversão do paradigma original: este produto abandona conexões físicas de EOL
 
 **Produtos Relacionados e Concorrentes**
 
-<a id="ref10"></a>[10] DSC SECURITY. *DSC PowerSeries PC1616*. Disponível em: https://www.dsc.com
+<a id="ref10"></a>[10] DSC SECURITY. *DSC PowerSeries PC1616*. Disponível em: https://www.dsc.com/alarm-security-products/PC1616%20-%20PowerSeries%20Control%20Panel%20PC1616/1
 
-<a id="ref11"></a>[11] PARADOX SECURITY. *Magellan MG5050 Systems*. Disponível em: https://www.paradox.com
+<a id="ref11"></a>[11] PARADOX SECURITY. *Magellan MG5050 Systems - Reference & Installation Manual*. Disponível em: https://www.paradox.com/Downloader/?ID=8706
 
-<a id="ref12"></a>[12] TEXECOM. *Premier Elite 48 Control Panels*. Disponível em: https://www.texe.com
+<a id="ref12"></a>[12] TEXECOM. *Premier Elite 48 Control Panels*. Disponível em: https://www.texe.com/products/premier-elite-48/
 
-<a id="ref13"></a>[13] BOSCH SECURITY. *Bosch Solution 3000 Series*. Disponível em: https://www.boschsecurity.com
+<a id="ref13"></a>[13] BOSCH SECURITY. *Bosch Solution 3000 Series*. Disponível em: https://media.boschsecurity.com/fs/media/pb/images/products/intrusion_alarm/solution_2000___3000/Solution-2000-3000-Brochure-2021.pdf
 
-<a id="ref14"></a>[14] AMAZON. *Ring Alarm Wireless Security*. Disponível em: https://ring.com
+<a id="ref14"></a>[14] AMAZON. *Ring Alarm (2nd Gen) - Setup Instructions and Installation Guide*. Disponível em: https://ring.com/us/en/support/articles/n67c7/Ring-Alarm-Gen-2-Setup-Instructions-and-Installation-Guide
 
