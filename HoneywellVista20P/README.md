@@ -103,10 +103,9 @@ A arquitetura monolítica e legada da Ademco pode ser transposta para o paradigm
 |------------------------|----------------------------------------|
 | Monitoramento Perimetral EOLR | Chave Magnética Digital (Reed-Switch) em pino GPIO com interrupção e `pull-up` interno. |
 | Detecção Volumétrica (PIR) | Sensor de Movimento ligado em porta digital com gatilho *Rising Edge*. |
-| Interface via Teclado ECP | Joystick Analógico (2 Eixos e 1 Botão) processado pelo ADC interno e mecanismo DMA. |
+| Interface via Teclado ECP (Input e Output) | **Input:** Joystick Analógico (2 Eixos e 1 Botão) processado pelo ADC e DMA.<br>**Output:** Tela OLED 0.98" ou LCD 16x2 controlada via barramento I2C para renderização dos menus. |
 | Sirene de Alta Potência | Buzzer Ativo (acionado em conjunto com Transistor Bipolar NPN 2N2222). |
 | Indicador Visual Estroboscópico | LED RGB de 5mm controlado via *hardware* pelo periférico LEDC (Modulação PWM). |
-
 ---
 
 ### 3.3. Arquitetura Conceitual
@@ -130,6 +129,7 @@ flowchart TD
     subgraph Sinalização e Atuadores
         E -->|PWM via Hardware API| F[LED RGB 5mm]
         E -->|Acionamento NPN 2N2222| G[Buzzer Ativo de Potência]
+        E -->|Renderização de Menus I2C| H[Tela OLED 0.98 / LCD 16x2]
     end
 
 ```
